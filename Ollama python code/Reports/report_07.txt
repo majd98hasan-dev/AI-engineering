@@ -1,0 +1,1 @@
+The search bar returns no results when the search term contains Swedish characters such as å, ä or ö, even when matching items exist.

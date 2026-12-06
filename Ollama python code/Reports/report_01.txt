@@ -1,0 +1,1 @@
+The application crashes when I try to upload a profile picture larger than 5 MB. No error message is displayed before it closes.
